@@ -1,4 +1,6 @@
-shit ive done
-built linux 7.x from source
-built firefox from source
-tried to do edit a iso for custom endeavour iso for personal use
+I have done:
+I built linux from source.
+I built twrp for devonn.
+I built firefox from source.
+I have edited endeavour iso for personal use only.
+I have built alfs for own.
